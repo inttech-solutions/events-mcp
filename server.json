@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "solutions.int-tech/events",
-  "title": "AEGIS Risk Events",
-  "description": "Read-only search of security events from the news by place, point and radius, category and date.",
-  "version": "1.0.1",
+  "title": "AEGIS Risk Events MCP",
+  "description": "Read-only search of risk events from the news by place, radius, category and date, with sources.",
+  "version": "1.0.2",
   "websiteUrl": "https://www.int-tech.solutions/mcp",
   "repository": {
     "url": "https://github.com/inttech-solutions/events-mcp",
